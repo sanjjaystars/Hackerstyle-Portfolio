@@ -1,0 +1,4 @@
+Sanjjay - Full Stack Developer
+
+This is a placeholder resume file.
+Replace with your latest PDF resume at public/resume.pdf and update utils/constants.js.
